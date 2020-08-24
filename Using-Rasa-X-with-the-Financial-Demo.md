@@ -1,3 +1,5 @@
+Rasa X is a tool for doing [Conversation Driven Development](https://blog.rasa.com/conversation-driven-development-a-better-approach-to-building-ai-assistants/) with your bot. Here, you can try it out with the Financial Services Bot to see how Rasa X works with some pre-loaded conversations. In addition to talking to your bot, you can annotate messages, save conversations as training and testing examples, and [share your bot](https://rasa.com/docs/rasa-x/installation-and-setup/install/local-mode/#share-your-bot-in-local-mode). 
+
 This is a guided workflow for using Rasa X in local mode with the Financial Services Example bot. Using pre-populated conversation data, you'll learn how to use Rasa X to make NLU annotations, save end-to-end tests, and train your model. 
 
 You can refer to README.md for how to get the Financial Demo Bot installed on your machine. 
@@ -49,4 +51,4 @@ If your local project directory is connected to a Git repository, you can commit
 
 You can optionally share your bot in local mode using ngrok using the following [guide](https://rasa.com/docs/rasa-x/installation-and-setup/install/local-mode/#share-your-bot-in-local-mode). 
 
-To access the full suite of features provided by Rasa X, including version control integration and automated CI/CD deployment, you will need to install Rasa X on a server using either [Docker-Compose](https://rasa.com/docs/rasa-x/installation-and-setup/install/docker-compose/) or [Kubernetes](https://rasa.com/docs/rasa-x/installation-and-setup/install/helm-chart/). 
+To deploy a bot in production and access additional features, including version control integration and automated CI/CD deployment, you will need to install Rasa X on a server using either [Docker-Compose](https://rasa.com/docs/rasa-x/installation-and-setup/install/docker-compose/) or [Kubernetes](https://rasa.com/docs/rasa-x/installation-and-setup/install/helm-chart/). 
