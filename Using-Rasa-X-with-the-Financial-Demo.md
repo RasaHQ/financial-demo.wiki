@@ -15,7 +15,7 @@ When Rasa X has started, it'll automatically open a window in your browser in th
 
 ## Making NLU Annotations
 
-Looking at the [conversation](http://localhost:5002/conversations/078a7345ae43483086f3449a5dba6ba8) marked with a red flag, you can see that the message `Hello friend` has been incorrectly classified with the intent `transfer_money`. You can tag this conversation by clicking the Tags gear on the right and selecting `nlu-issue`. 
+Looking at the [conversation](http://localhost:5002/conversations/078a7345ae43483086f3449a5dba6ba8) marked with a red flag, you can see that the message `Hello friend` has been incorrectly classified with the intent `transfer_money`. You can tag this conversation by clicking the Tags gear on the right and selecting `nlu-issue`. You could choose to name the tag something else too, or create a new tag.
 
 To make the correction, click on the 'Hello friend' message, use the drop-down menu on the right to update the intent from `transfer_money` to `greet`, and click 'Save'. The conversation can now be marked as reviewed. 
 
