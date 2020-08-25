@@ -1,6 +1,4 @@
-Rasa X is a tool for [Conversation Driven Development](https://blog.rasa.com/conversation-driven-development-a-better-approach-to-building-ai-assistants/) for conversational assistants. Here, you can try it out with the Financial Services Bot to see how Rasa X works with some pre-loaded conversations. In addition to talking to your bot, you can annotate messages, save conversations as training and testing examples, and [share your bot](https://rasa.com/docs/rasa-x/installation-and-setup/install/local-mode/#share-your-bot-in-local-mode). 
-
-This is a guided workflow for using Rasa X in local mode with the Financial Services Example bot. Using pre-populated conversation data, you'll learn how to use Rasa X to make NLU annotations, save end-to-end tests, and train your model. 
+This is a guided workflow for using Rasa X in local mode with the Financial Services Example bot. Rasa X is a tool for [Conversation Driven Development](https://blog.rasa.com/conversation-driven-development-a-better-approach-to-building-ai-assistants/) for conversational assistants. Here, you can try it out with the Financial Services Bot to see how Rasa X works with pre-populated conversation data. In addition to talking to your bot, you can annotate messages, save conversations as training and testing examples, and [share your bot](https://rasa.com/docs/rasa-x/installation-and-setup/install/local-mode/#share-your-bot-in-local-mode). 
 
 You can refer to README.md for how to get the Financial Demo Bot installed on your machine. 
 
