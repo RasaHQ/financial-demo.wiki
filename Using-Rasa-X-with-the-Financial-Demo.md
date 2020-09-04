@@ -15,13 +15,13 @@ When Rasa X has started, it'll automatically open a window in your browser in th
 
 ## Making NLU Annotations
 
-Looking at the [conversation](http://localhost:5002/conversations/078a7345ae43483086f3449a5dba6ba8) marked with a red flag, you can see that the message `Hello friend` has been incorrectly classified with the intent `transfer_money`. You can tag this conversation by clicking the Tags gear on the right and selecting `nlu-issue`. You could choose to name the tag something else too, or create a new tag.
+Looking at the conversation marked with a red flag, you can see that the message `Hello friend` has been incorrectly classified with the intent `transfer_money`. You can tag this conversation by clicking the Tags gear on the right and selecting `nlu-issue`. You could choose to name the tag something else too, or create a new tag.
 
 To make the correction, click on the 'Hello friend' message, use the drop-down menu on the right to update the intent from `transfer_money` to `greet`, and click 'Save'. The conversation can now be marked as reviewed. 
 
 ## Saving a Conversation Test
 
-Click on the next unmarked [conversation](http://localhost:5002/conversations/c9f18e458e3b4595a9bf2c4024f55a3f) in the left column to review. We can see that this conversation completed without issue. The end-to-end story can be retrieved by clicking the last message in the conversation `Successfully transferred $500.00 to Kyle Gardner` and selecting `End-to-end Story` in the right column. 
+Click on the next unmarked conversation in the left column to review. We can see that this conversation completed without issue. The end-to-end story can be retrieved by clicking the last message in the conversation `Successfully transferred $500.00 to Kyle Gardner` and selecting `End-to-end Story` in the right column. 
 
 When using Rasa X on a server connected to Git (as opposed to local mode), you'll be able to incorporate this story into your tests automatically with the `Save to conversation test` button. In local mode, you can save this as a conversation test by copying the story and pasting into the tests/conversation_tests.md file. 
 
